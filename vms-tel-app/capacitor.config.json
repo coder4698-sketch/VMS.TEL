@@ -1,0 +1,8 @@
+{
+  "appId": "com.vijaymobileshop.vmstel",
+  "appName": "VMS.TEL",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
